@@ -124,18 +124,78 @@ export const skills = [
 ];
 
 export const tools = [
-  "Microsoft Office",
-  "Google Workspace", 
-  "Slack",
-  "Trello",
-  "Asana",
-  "Salesforce",
-  "HubSpot",
-  "Zoom",
-  "Canva",
-  "WordPress",
-  "Mailchimp",
-  "QuickBooks"
+  {
+    name: "Microsoft Office",
+    icon: "FileText",
+    url: "https://www.office.com/",
+    color: "from-blue-500 to-blue-600"
+  },
+  {
+    name: "Google Workspace",
+    icon: "Globe",
+    url: "https://workspace.google.com/",
+    color: "from-red-500 to-yellow-500"
+  },
+  {
+    name: "Slack",
+    icon: "MessageSquare",
+    url: "https://slack.com/",
+    color: "from-purple-500 to-pink-500"
+  },
+  {
+    name: "Trello",
+    icon: "Kanban",
+    url: "https://trello.com/",
+    color: "from-blue-400 to-blue-600"
+  },
+  {
+    name: "Asana",
+    icon: "CheckCircle",
+    url: "https://asana.com/",
+    color: "from-orange-500 to-red-500"
+  },
+  {
+    name: "Salesforce",
+    icon: "Cloud",
+    url: "https://salesforce.com/",
+    color: "from-blue-500 to-cyan-500"
+  },
+  {
+    name: "HubSpot",
+    icon: "Target",
+    url: "https://hubspot.com/",
+    color: "from-orange-400 to-orange-600"
+  },
+  {
+    name: "Zoom",
+    icon: "Video",
+    url: "https://zoom.us/",
+    color: "from-blue-500 to-indigo-600"
+  },
+  {
+    name: "Canva",
+    icon: "Palette",
+    url: "https://canva.com/",
+    color: "from-purple-400 to-pink-500"
+  },
+  {
+    name: "WordPress",
+    icon: "Globe2",
+    url: "https://wordpress.com/",
+    color: "from-blue-600 to-gray-700"
+  },
+  {
+    name: "Mailchimp",
+    icon: "Mail",
+    url: "https://mailchimp.com/",
+    color: "from-yellow-400 to-yellow-600"
+  },
+  {
+    name: "QuickBooks",
+    icon: "Calculator",
+    url: "https://quickbooks.intuit.com/",
+    color: "from-green-500 to-blue-500"
+  }
 ];
 
 export const portfolio = [
