@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { 
   FileText, Globe, MessageSquare, CheckCircle, Cloud, Target, 
-  Video, Palette, Globe2, Mail, Calculator, ExternalLink, Trello 
+  Video, Palette, Globe2, Mail, Calculator, ExternalLink, Grid3X3 
 } from 'lucide-react';
 import { skills, tools } from '../mock';
 
@@ -17,7 +17,7 @@ const iconMap = {
   Globe2,
   Mail,
   Calculator,
-  Kanban: Trello // Using Trello icon for Kanban
+  Kanban: Grid3X3 // Using Grid3X3 icon for Kanban/Trello
 };
 
 const SkillsSection = () => {
