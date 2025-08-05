@@ -1,5 +1,24 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { 
+  FileText, Globe, MessageSquare, CheckCircle, Cloud, Target, 
+  Video, Palette, Globe2, Mail, Calculator, ExternalLink 
+} from 'lucide-react';
 import { skills, tools } from '../mock';
+
+const iconMap = {
+  FileText,
+  Globe,
+  MessageSquare,
+  CheckCircle: CheckCircle,
+  Cloud,
+  Target,
+  Video,
+  Palette,
+  Globe2,
+  Mail,
+  Calculator,
+  Kanban: CheckCircle // Using CheckCircle as fallback for Kanban
+};
 
 const SkillsSection = () => {
   const [isVisible, setIsVisible] = useState(false);
