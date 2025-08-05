@@ -130,19 +130,40 @@ const SkillsSection = () => {
           </h3>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-8">
-            {tools.map((tool, index) => (
-              <div 
-                key={index}
-                className={`group bg-gray-50 dark:bg-gray-700/50 p-4 rounded-lg text-center hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 transform hover:scale-105 hover:-translate-y-1 transition-all duration-300 ${
-                  isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-                }`}
-                style={{ animationDelay: `${index * 50}ms` }}
-              >
-                <span className="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-all duration-300">
-                  {tool}
-                </span>
-              </div>
-            ))}
+            {tools.map((tool, index) => {
+              const IconComponent = iconMap[tool.icon] || FileText;
+              
+              return (
+                <a
+                  key={index}
+                  href={tool.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`group bg-gray-50 dark:bg-gray-700/50 p-6 rounded-lg text-center hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 transform hover:scale-105 hover:-translate-y-1 transition-all duration-300 cursor-pointer ${
+                    isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+                  }`}
+                  style={{ animationDelay: `${index * 50}ms` }}
+                >
+                  <div className="flex flex-col items-center space-y-3">
+                    {/* Icon with gradient background */}
+                    <div className={`w-12 h-12 bg-gradient-to-r ${tool.color} rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-all duration-300 shadow-lg group-hover:shadow-xl`}>
+                      <IconComponent className="w-6 h-6 text-white" />
+                    </div>
+                    
+                    {/* Tool name */}
+                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-all duration-300">
+                      {tool.name}
+                    </span>
+                    
+                    {/* External link icon */}
+                    <ExternalLink className="w-3 h-3 text-gray-400 dark:text-gray-500 opacity-0 group-hover:opacity-100 transition-all duration-300" />
+                  </div>
+                  
+                  {/* Hover glow effect */}
+                  <div className={`absolute inset-0 bg-gradient-to-r ${tool.color} opacity-0 group-hover:opacity-10 rounded-lg transition-opacity duration-300`}></div>
+                </a>
+              );
+            })}
           </div>
 
           <div className="inline-flex items-center px-6 py-3 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-400 rounded-full border border-green-200 dark:border-green-700 transform hover:scale-105 transition-all duration-300">
